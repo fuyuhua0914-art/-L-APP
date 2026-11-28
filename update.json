@@ -1,15 +1,15 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 164,
-  "versionName": "2.3.8-sec1-r87-lyrics-scroll",
-  "apkUrl": "https://raw.githubusercontent.com/fuyuhua0914-art/-L-APP/main/XingyueL-Cluster-r87-lyrics-scroll-signed.apk",
-  "sha256": "7b4bb1035cad81d3a3c1f75924293978d06db85f90f8491e9df8cabd8c79e353",
-  "size": 7354500,
+  "versionCode": 166,
+  "versionName": "2.3.8-sec1-r89-m3-gundam",
+  "apkUrl": "https://raw.githubusercontent.com/fuyuhua0914-art/-L-APP/main/XingyueL-Cluster-r89-m3-gundam-signed.apk",
+  "sha256": "bb9037314d762338f23fd3bf340b56f470094b6fbe773cf3ff954578799f1fc8",
+  "size": 8354399,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-28T17:23:18+08:00",
+  "publishedAt": "2026-11-28T18:20:54+08:00",
   "changelog": [
-    "新增单排歌词，单排、双排和三排使用 280 毫秒缓出滚动。",
-    "相邻歌词随位置放大、提亮或淡出。换歌、切换行数和跳句时直接落位。"
+    "新增 M3 白盘双表和高达液态能量仪表。",
+    "两套表盘主图采用无损压缩，保留原图尺寸。"
   ]
 }
