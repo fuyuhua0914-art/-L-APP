@@ -1,15 +1,15 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 168,
-  "versionName": "2.3.8-sec1-r91-mode-visible",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v91/XingyueL-Cluster-r91-mode-visible-signed.apk",
-  "sha256": "55694dd83004c27937c123ddb599afe9d175abd0cb97e2d6afaf4f6e347b8969",
-  "size": 8358495,
+  "versionCode": 169,
+  "versionName": "2.3.8-sec1-r92-android9-selftest",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v92/XingyueL-Cluster-r92-android9-selftest-signed.apk",
+  "sha256": "0e829ec88af13e7af2dfd2fb7f4b0338ea61b3e06330500d800e7dfa6aaa0e71",
+  "size": 8362591,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-28T23:05:35+08:00",
+  "publishedAt": "2026-11-29T00:16:06+08:00",
   "changelog": [
-    "修复主界面 MODE 按键开关被隐藏的问题。",
-    "Android 9 和 11 可启用，其他系统显示适用范围。"
+    "新增 21–23 款 Android 9 点火周期识别与双表自检。",
+    "Android 9 查看详情新增本地 ADB、Root 和点火数据诊断。"
   ]
 }
