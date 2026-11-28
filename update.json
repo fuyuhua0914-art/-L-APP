@@ -1,17 +1,15 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 167,
-  "versionName": "2.3.8-sec1-r90-mode-qq-android9",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v90/XingyueL-Cluster-r90-mode-qq-android9-signed.apk",
-  "sha256": "5754676c7dad7ba92451a4f23c8823928435020c91fe8ff0d263ce03807ad8f3",
+  "versionCode": 168,
+  "versionName": "2.3.8-sec1-r91-mode-visible",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v91/XingyueL-Cluster-r91-mode-visible-signed.apk",
+  "sha256": "55694dd83004c27937c123ddb599afe9d175abd0cb97e2d6afaf4f6e347b8969",
   "size": 8358495,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-28T22:47:37+08:00",
+  "publishedAt": "2026-11-28T23:05:35+08:00",
   "changelog": [
-    "新增方向盘 MODE 按键控制，支持选择单击或双击开关仪表。",
-    "适配 Android 9 仪表飞屏启动及地图本地 ADB，Android 11 保持原流程。",
-    "优化原厂 QQ 音乐歌词匹配。",
-    "安装包通过 GitHub Releases 发布。"
+    "修复主界面 MODE 按键开关被隐藏的问题。",
+    "Android 9 和 11 可启用，其他系统显示适用范围。"
   ]
 }
