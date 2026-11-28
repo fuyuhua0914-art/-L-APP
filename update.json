@@ -1,15 +1,15 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 162,
-  "versionName": "2.3.8-sec1-r85-update-panel",
-  "apkUrl": "https://raw.githubusercontent.com/fuyuhua0914-art/-L-APP/main/XingyueL-Cluster-r85-update-panel-signed.apk",
-  "sha256": "2fd3d85b0b4d81c33217949ee5a0f06cd82b2d842737f964e28a68d2f305b20e",
-  "size": 7350404,
+  "versionCode": 164,
+  "versionName": "2.3.8-sec1-r87-lyrics-scroll",
+  "apkUrl": "https://raw.githubusercontent.com/fuyuhua0914-art/-L-APP/main/XingyueL-Cluster-r87-lyrics-scroll-signed.apk",
+  "sha256": "7b4bb1035cad81d3a3c1f75924293978d06db85f90f8491e9df8cabd8c79e353",
+  "size": 7354500,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-28T13:02:58+08:00",
+  "publishedAt": "2026-11-28T17:23:18+08:00",
   "changelog": [
-    "在线更新弹窗采用与查看详情一致的小卡片样式。",
-    "当前版本与仓库版本并排显示。"
+    "新增单排歌词，单排、双排和三排使用 280 毫秒缓出滚动。",
+    "相邻歌词随位置放大、提亮或淡出。换歌、切换行数和跳句时直接落位。"
   ]
 }
