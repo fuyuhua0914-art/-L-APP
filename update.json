@@ -1,15 +1,15 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 171,
-  "versionName": "2.3.8-sec1-r94-oem-qq-cover",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v94/XingyueL-Cluster-r94-oem-qq-cover-signed.apk",
-  "sha256": "cc8d740cb4c31a5974b3e5ced8ac3f50ac0290cdaac14bee0503549a74781d9e",
+  "versionCode": 173,
+  "versionName": "2.3.8-sec1-r96-day-night-catalog",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v96/XingyueL-Cluster-r96-day-night-catalog-signed.apk",
+  "sha256": "ccbf0e10b54e20c1c00b89d7647ff57239dd138d65ddc8ddb84fdd7060b62f73",
   "size": 9167165,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-29T10:02:49+08:00",
+  "publishedAt": "2026-11-29T11:24:57+08:00",
   "changelog": [
-    "修复原厂 QQ 音乐封面读取。",
-    "新增四层随动透显仪表和银灰双表，内置共 19 套。"
+    "仪表选择器分为日间 4 套和夜间 15 套，切换页签保留当前仪表。",
+    "在线更新支持两个 Release 下载镜像和 GitHub 直连。"
   ]
 }
