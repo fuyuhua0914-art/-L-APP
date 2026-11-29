@@ -1,15 +1,15 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 173,
-  "versionName": "2.3.8-sec1-r96-day-night-catalog",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v96/XingyueL-Cluster-r96-day-night-catalog-signed.apk",
-  "sha256": "ccbf0e10b54e20c1c00b89d7647ff57239dd138d65ddc8ddb84fdd7060b62f73",
+  "versionCode": 174,
+  "versionName": "2.3.8-sec1-r97-day-night-switch",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v97/XingyueL-Cluster-r97-day-night-switch-signed.apk",
+  "sha256": "6986073832ed2aedeb97caf5e6214d0a085bcdfc4b9b7ef7cae899ff6131d2ba",
   "size": 9167165,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-29T11:24:57+08:00",
+  "publishedAt": "2026-11-29T11:34:52+08:00",
   "changelog": [
-    "仪表选择器分为日间 4 套和夜间 15 套，切换页签保留当前仪表。",
-    "在线更新支持两个 Release 下载镜像和 GitHub 直连。"
+    "恢复日间与夜间各自选表，收到车机日夜模式后自动切换。",
+    "日间 4 套、夜间 15 套的分类保持不变。"
   ]
 }
