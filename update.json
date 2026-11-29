@@ -1,15 +1,15 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 176,
-  "versionName": "2.3.8-sec1-r99-grouped-picker",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v99/XingyueL-Cluster-r99-grouped-picker-signed.apk",
-  "sha256": "92320c2aecf682e23cb2f1206da204384bc1f1b1e39266345a3a1503e2f289b4",
-  "size": 9167165,
+  "versionCode": 177,
+  "versionName": "2.3.8-sec1-r100-picker-modes",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v100/XingyueL-Cluster-r100-picker-modes-signed.apk",
+  "sha256": "38caa8b1e58fad86a2ab5856ae7a1b26e6c51a60c66da55b3afeeeb20e574b19",
+  "size": 9171261,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-29T15:35:16+08:00",
+  "publishedAt": "2026-11-29T15:45:53+08:00",
   "changelog": [
-    "仪表选择器单页显示日间 4 套、夜间 15 套，各保留独立选择。",
-    "APP 固定外观只改变页面，投屏仪表随车机日夜信号切换。"
+    "日间与夜间模式页签都显示全部 19 套，白底分组在上，深底分组在下。",
+    "两个模式独立选择，单击选中，双击确认退出。"
   ]
 }
