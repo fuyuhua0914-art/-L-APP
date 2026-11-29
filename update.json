@@ -1,15 +1,15 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 177,
-  "versionName": "2.3.8-sec1-r100-picker-modes",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v100/XingyueL-Cluster-r100-picker-modes-signed.apk",
-  "sha256": "38caa8b1e58fad86a2ab5856ae7a1b26e6c51a60c66da55b3afeeeb20e574b19",
-  "size": 9171261,
+  "versionCode": 179,
+  "versionName": "2.3.8-sec1-r102-mario-pivot",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v102/V102.apk",
+  "sha256": "85b763e204e805c1945154bbe3e0294baecb1fd03cfae52801d2af1364f1913f",
+  "size": 9726191,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-29T15:45:53+08:00",
+  "publishedAt": "2026-11-29T18:08:09+08:00",
   "changelog": [
-    "日间与夜间模式页签都显示全部 19 套，白底分组在上，深底分组在下。",
-    "两个模式独立选择，单击选中，双击确认退出。"
+    "新增马里奥像素仪表与 MONJARO 白色双圆仪表。",
+    "修正马里奥的两根指针轴心。"
   ]
 }
