@@ -1,15 +1,15 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 169,
-  "versionName": "2.3.8-sec1-r92-android9-selftest",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v92/XingyueL-Cluster-r92-android9-selftest-signed.apk",
-  "sha256": "0e829ec88af13e7af2dfd2fb7f4b0338ea61b3e06330500d800e7dfa6aaa0e71",
-  "size": 8362591,
+  "versionCode": 171,
+  "versionName": "2.3.8-sec1-r94-oem-qq-cover",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v94/XingyueL-Cluster-r94-oem-qq-cover-signed.apk",
+  "sha256": "cc8d740cb4c31a5974b3e5ced8ac3f50ac0290cdaac14bee0503549a74781d9e",
+  "size": 9167165,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-29T00:16:06+08:00",
+  "publishedAt": "2026-11-29T10:02:49+08:00",
   "changelog": [
-    "新增 21–23 款 Android 9 点火周期识别与双表自检。",
-    "Android 9 查看详情新增本地 ADB、Root 和点火数据诊断。"
+    "修复原厂 QQ 音乐封面读取。",
+    "新增四层随动透显仪表和银灰双表，内置共 19 套。"
   ]
 }
