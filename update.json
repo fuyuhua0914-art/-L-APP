@@ -1,15 +1,14 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 179,
-  "versionName": "2.3.8-sec1-r102-mario-pivot",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v102/V102.apk",
-  "sha256": "85b763e204e805c1945154bbe3e0294baecb1fd03cfae52801d2af1364f1913f",
-  "size": 9726191,
+  "versionCode": 180,
+  "versionName": "V103",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v103/V103.apk",
+  "sha256": "fefc724b571a96e49521bd6a0d3519506c63e4432bc8ae48f8cee8a8ae71217c",
+  "size": 9746671,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-29T18:08:09+08:00",
+  "publishedAt": "2026-11-29T18:23:42+08:00",
   "changelog": [
-    "新增马里奥像素仪表与 MONJARO 白色双圆仪表。",
-    "修正马里奥的两根指针轴心。"
+    "更新马里奥仪表底图及缩略图。"
   ]
 }
