@@ -1,14 +1,16 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 180,
-  "versionName": "V103",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v103/V103.apk",
-  "sha256": "fefc724b571a96e49521bd6a0d3519506c63e4432bc8ae48f8cee8a8ae71217c",
-  "size": 9746671,
+  "versionCode": 207,
+  "versionName": "V130",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v130/V130.apk",
+  "sha256": "6cd316e59ce3bc7058f0990fb78c66e68706c754f301c1eb043b194808915a07",
+  "size": 15060705,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-29T18:23:42+08:00",
+  "publishedAt": "2026-12-02T14:35:53+08:00",
   "changelog": [
-    "更新马里奥仪表底图及缩略图。"
+    "未实车验证，谨慎安装。",
+    "优化音乐律动，强拍升高、弱拍回落，静音归底。",
+    "保留分段灯条和炫彩流动。"
   ]
 }
