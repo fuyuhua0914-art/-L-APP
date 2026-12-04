@@ -1,16 +1,18 @@
 {
   "packageName": "com.huayu.cluster",
-  "versionCode": 207,
-  "versionName": "V130",
-  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v130/V130.apk",
-  "sha256": "6cd316e59ce3bc7058f0990fb78c66e68706c754f301c1eb043b194808915a07",
-  "size": 15060705,
+  "versionCode": 229,
+  "versionName": "V152",
+  "apkUrl": "https://github.com/fuyuhua0914-art/-L-APP/releases/download/v152/V152.apk",
+  "sha256": "204d4fe19f026fe54d72bfd4560d2c3960a904e1df50c830f99d2d8c232f8fd5",
+  "size": 15679894,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-02T14:35:53+08:00",
+  "publishedAt": "2026-12-04T18:12:05+08:00",
   "changelog": [
     "未实车验证，谨慎安装。",
-    "优化音乐律动，强拍升高、弱拍回落，静音归底。",
-    "保留分段灯条和炫彩流动。"
+    "新增经典双圆及金碳机甲夜间仪表。",
+    "校准转速刻度，补齐金碳机甲白色高亮弧段。",
+    "优化仪表选择、轮换设置和编辑界面。",
+    "地图默认显示在表盘上方，保留用户已保存的层级。"
   ]
 }
